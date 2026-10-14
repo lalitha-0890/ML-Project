@@ -1,0 +1,113 @@
+z+0p
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heart Disease Predection | Heart Disease Prediction</title>
+<style>
+:root{--purple:#4f46e5;--blue:#2563eb;--ink:#17213b;--muted:#68758d;--line:#e4e8f2;--bg:#f6f8ff;--green:#13834a;--red:#b42336;--amber:#946200}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:12px 18px;font-weight:700}.primary{color:white;background:linear-gradient(100deg,#2563eb,#8b5cf6)}.secondary{background:#eeebff;color:#5632c8}.hidden{display:none!important}
+.login-layout{min-height:100vh;display:grid;grid-template-columns:54.5% 45.5%;background:white}.hero{padding:42px;position:relative;overflow:hidden;color:white;background:linear-gradient(140deg,#123c91,#4f46e5 55%,#8b5cf6);display:flex;flex-direction:column;justify-content:center}.hero:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-70px;top:-90px;background:#ffffff16}.brand{font-size:21px;font-weight:800;position:absolute;top:42px;left:42px}.brand span{display:inline-grid;place-items:center;background:#ffffff2b;border-radius:12px;width:40px;height:40px;margin-right:10px}.hero h1{font-size:clamp(34px,4vw,46px);line-height:1.05;margin:40px 0 18px;max-width:540px}.hero p{font-size:16px;line-height:1.8;color:#f0eaff;max-width:550px}.pill{display:inline-block;margin-top:10px;padding:10px 14px;border:1px solid #ffffff55;background:#ffffff1b;border-radius:30px;font-size:13px}.login-card{align-self:center;width:min(440px,calc(100% - 48px));margin:auto}.login-card h2{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 30px}.field{display:block;font-size:13px;font-weight:700;margin:18px 0 7px}.login-card input,.form-input{width:100%;padding:15px;border:1px solid var(--line);border-radius:13px;background:#fbfcff;outline:none}.login-card input:focus,.form-input:focus{border-color:#8061ef;box-shadow:0 0 0 3px #8061ef1b}.login-card .primary{width:100%;margin-top:18px}.demo-note{text-align:center;font-size:12px;color:var(--muted);margin-top:18px}.error{color:var(--red);font-size:13px;margin-top:10px}
+.app{min-height:100vh}.topbar{background:white;border-bottom:1px solid var(--line);padding:15px clamp(18px,4vw,54px);display:flex;align-items:center;justify-content:space-between;gap:16px}.topbrand{font-weight:800;font-size:20px;color:#4f46e5}.topbrand span{margin-right:8px}.top-actions{display:flex;gap:8px;align-items:center}.main{max-width:1200px;margin:0 auto;padding:30px 22px 60px}.welcome h1{font-size:30px;margin:0 0 6px}.welcome p{color:var(--muted);margin:0}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}.tab{background:#fff;border:1px solid var(--line);color:#59647b}.tab.active{background:#ece8ff;color:#5636ce;border-color:#d7ccff}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 5px 20px #1c2a4a08}.card h2,.card h3{margin:0 0 12px}.card p{color:var(--muted);line-height:1.6}.wide{grid-column:1/-1}.inputs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.inputs-grid label{font-size:13px;font-weight:700;display:block}.inputs-grid input,.inputs-grid select{display:block;margin-top:7px;width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:white}.notice{padding:13px 15px;border-radius:12px;background:#f0edff;color:#5139ac;font-size:13px;line-height:1.55}.result{margin-top:16px;padding:18px;border-radius:14px;background:#f7f8fc;border:1px solid var(--line)}.result.low{background:#eaf8ef;border-color:#b6e6c6}.result.mod{background:#fff7e5;border-color:#f1d58b}.result.high{background:#fff0f0;border-color:#f2b6be}.result strong{display:block;font-size:18px;margin-bottom:6px}.tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tip{border:1px solid var(--line);border-radius:14px;padding:15px;background:#fcfdff}.tip .emoji{font-size:23px}.tip h3{font-size:15px;margin:7px 0}.tip p{font-size:13px;margin:0;line-height:1.55}.checklist{display:grid;gap:12px}.checkrow{display:flex;align-items:flex-start;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px}.checkrow input{margin-top:4px;accent-color:#6848df}.checkrow span{font-size:14px;line-height:1.5}.progress{height:8px;background:#eceef6;border-radius:9px;overflow:hidden;margin:12px 0}.progress div{height:100%;width:0;background:linear-gradient(90deg,#5d5ce8,#8a54f6);transition:width .2s}.small{font-size:12px!important}.history-item{border-bottom:1px solid var(--line);padding:12px 0}.history-item:last-child{border-bottom:0}.footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}.toast{margin:12px 0;color:var(--green);font-size:13px}
+@media(max-width:760px){.login-layout{grid-template-columns:1fr}.hero{min-height:310px;padding:28px}.brand{top:24px;left:28px}.hero h1{margin-top:75px;font-size:34px}.login-card{padding:35px 0 45px}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.tips,.inputs-grid{grid-template-columns:1fr}.topbar{align-items:flex-start}.top-actions{flex-wrap:wrap;justify-content:flex-end}}
+</style>
+</head>
+<body>
+<section id="login" class="login-layout">
+  <div class="hero">
+    <div class="brand"><span>♥</span>Heart Disease Predection</div>
+    <h1>Heart Disease<br>Predection</h1>
+    <p>Machine-learning based decision support using Logistic Regression, Support Vector Machine and K-Nearest Neighbours.</p>
+    <div><span class="pill">Early risk assessment • ML Decision Support</span></div>
+  </div>
+  <div class="login-card">
+    <h2>Welcome back 👋</h2><p class="sub">Sign in to access your prediction dashboard.</p>
+    <form id="loginForm">
+      <label class="field" for="email">Email</label><input id="email" type="email" placeholder="Enter email" required>
+      <label class="field" for="password">Password</label><input id="password" type="password" placeholder="Enter password" required>
+      <button class="primary" type="submit">Sign In</button>
+      <div id="loginError" class="error"></div>
+    </form>
+    <div class="demo-note">Demo login: enter any valid-looking email and password</div>
+  </div>
+</section>
+<section id="app" class="app hidden">
+  <header class="topbar"><div class="topbrand"><span>♥</span>Heart Disease Predection</div><div class="top-actions"><span id="userLabel" class="small"></span><button class="secondary" id="logout">Sign out</button></div></header>
+  <main class="main">
+    <div class="welcome"><h1>Your heart health dashboard 💜</h1><p>Explore a demo risk assessment, practical feedback, and everyday heart-health habits.</p></div>
+    <nav class="tabs" aria-label="Dashboard sections">
+      <button class="tab active" data-section="prediction">Prediction</button><button class="tab" data-section="feedback">Health Feedback</button><button class="tab" data-section="precautions">Precautions</button><button class="tab" data-section="history">History</button><button class="tab" data-section="settings">Settings</button>
+    </nav>
+    <section id="prediction" class="section grid">
+      <div class="card">
+        <h2>Heart health assessment</h2><p>Enter sample values to demonstrate how a risk-assessment interface can work.</p>
+        <div class="notice">Important: this demo form does <b>not</b> run a trained machine-learning model. Its result is a simple illustrative score, not a medical prediction or diagnosis.</div>
+        <form id="predictionForm">
+          <div class="inputs-grid" style="margin-top:16px">
+            <label>Age (years)<input id="age" type="number" min="1" max="120" value="45" required></label>
+            <label>Resting blood pressure (mmHg)<input id="bp" type="number" min="50" max="260" value="120" required></label>
+            <label>Total cholesterol (mg/dL)<input id="chol" type="number" min="80" max="700" value="190" required></label>
+            <label>Resting heart rate (bpm)<input id="hr" type="number" min="30" max="240" value="75" required></label>
+            <label>Smoking status<select id="smoking"><option value="0">No</option><option value="1">Yes</option></select></label>
+            <label>Known diabetes<select id="diabetes"><option value="0">No</option><option value="1">Yes</option></select></label>
+            <label>Regular physical activity<select id="activity"><option value="0">Yes</option><option value="1">No</option></select></label>
+            <label>Family history of heart disease<select id="family"><option value="0">No</option><option value="1">Yes</option></select></label>
+          </div>
+          <button class="primary" type="submit" style="margin-top:18px">Generate demo feedback</button>
+        </form>
+        <div id="predictionResult" class="result"><strong>No assessment yet</strong>Complete the form to see illustrative feedback.</div>
+      </div>
+      <div class="card"><h2>Quick heart-health reminders</h2><div class="tips">
+        <div class="tip"><div class="emoji">🥗</div><h3>Eat balanced meals</h3><p>Choose vegetables, fruit, whole grains, pulses, and unsaturated fats. Limit excess salt and highly processed foods.</p></div>
+        <div class="tip"><div class="emoji">🚶</div><h3>Move regularly</h3><p>Build toward about 150 minutes of moderate activity per week, if appropriate for your health.</p></div>
+        <div class="tip"><div class="emoji">🚭</div><h3>Avoid tobacco</h3><p>Do not smoke or vape; seek support to quit if needed.</p></div>
+        <div class="tip"><div class="emoji">🩺</div><h3>Know your numbers</h3><p>Check blood pressure, cholesterol, and blood sugar with a healthcare professional.</p></div>
+      </div></div>
+    </section>
+    <section id="feedback" class="section hidden grid">
+      <div class="card wide"><h2>Personalized health feedback</h2><p id="feedbackIntro">Generate a demo assessment to receive feedback here.</p><div id="feedbackContent" class="tips">
+        <div class="tip"><div class="emoji">💚</div><h3>Build healthy habits</h3><p>Focus on sustainable habits rather than one-off changes.</p></div>
+        <div class="tip"><div class="emoji">🩺</div><h3>Seek clinical advice</h3><p>Discuss risk factors and screening with a qualified healthcare professional.</p></div>
+      </div><p class="small">A low illustrative score does not rule out heart disease. Only a qualified clinician can assess your health.</p></div>
+    </section>
+    <section id="precautions" class="section hidden grid">
+      <div class="card wide"><h2>Precautions for better heart health 💗</h2><p>Small, consistent changes can support cardiovascular health.</p><div class="tips">
+        <div class="tip"><div class="emoji">🥦</div><h3>1. Choose heart-friendly food</h3><p>Eat a variety of vegetables, fruit, beans, lentils, nuts, whole grains, and healthy oils. Limit trans fats, excess saturated fat, added sugar, and salt.</p></div>
+        <div class="tip"><div class="emoji">🏃</div><h3>2. Stay active</h3><p>Start at a comfortable level and increase gradually. Many adults can aim for at least 150 minutes of moderate activity weekly; ask a clinician if unsure what is safe.</p></div>
+        <div class="tip"><div class="emoji">🚭</div><h3>3. Avoid smoking and tobacco</h3><p>Smoking and tobacco increase cardiovascular risk. Support and cessation services can help you quit.</p></div>
+        <div class="tip"><div class="emoji">😴</div><h3>4. Prioritize sleep and stress care</h3><p>Keep a consistent sleep routine, use relaxing activities, and seek support when stress feels difficult to manage.</p></div>
+        <div class="tip"><div class="emoji">🩺</div><h3>5. Monitor key health measures</h3><p>Check blood pressure, cholesterol, and blood sugar as advised. Take prescribed medicines as directed and do not stop them without medical advice.</p></div>
+        <div class="tip"><div class="emoji">⚖️</div><h3>6. Keep up with checkups</h3><p>Talk with a healthcare professional about your personal risk, family history, and preventive screening.</p></div>
+      </div>
+      <div class="notice" style="margin-top:18px"><b>Emergency warning:</b> New or severe chest pressure/pain, shortness of breath, cold sweat, faintness, or pain spreading to the arm, back, neck, or jaw may be an emergency. Call your local emergency number immediately; in India, call 112. Do not wait for this website's result.</div></div>
+      <div class="card wide"><h2>Daily habit checklist</h2><p>Tick the habits you complete today. Your progress is saved only in this open page and resets when it is reloaded.</p><div id="checklist" class="checklist">
+        <label class="checkrow"><input type="checkbox"><span>Had a balanced meal with vegetables or fruit</span></label>
+        <label class="checkrow"><input type="checkbox"><span>Did some safe physical activity or movement</span></label>
+        <label class="checkrow"><input type="checkbox"><span>Avoided tobacco and smoking</span></label>
+        <label class="checkrow"><input type="checkbox"><span>Drank water and limited excess salt/sugary drinks</span></label>
+        <label class="checkrow"><input type="checkbox"><span>Made time to relax and follow a sleep routine</span></label>
+      </div><div class="progress"><div id="progressBar"></div></div><div id="progressText" class="small">0 of 5 habits completed</div></div>
+    </section>
+    <section id="history" class="section hidden"><div class="card"><h2>Prediction history</h2><p>Assessments made during this browser session appear here.</p><div id="historyList">No assessments yet.</div></div></section>
+    <section id="settings" class="section hidden"><div class="card"><h2>Settings</h2><p>Signed in as <b id="settingsEmail"></b></p><p>This demo stores no account or health data on a server. Refreshing the page clears the session history.</p><button class="secondary" id="clearHistory">Clear session history</button><div id="settingsMessage" class="toast"></div></div></section>
+    <div class="footer">Educational demo only • Not a medical device • Do not use this page to diagnose or rule out disease.</div>
+  </main>
+</section>
+<script>
+const $=id=>document.getElementById(id);
+let historyItems=[],lastAssessment=null;
+$('loginForm').addEventListener('submit',e=>{e.preventDefault();const email=$('email').value.trim(),password=$('password').value;if(!email.includes('@')||!email.split('@')[1]?.includes('.')||!password){$('loginError').textContent='Enter a valid-looking email and a password.';return;}$('loginError').textContent='';$('userLabel').textContent=email;$('settingsEmail').textContent=email;$('login').classList.add('hidden');$('app').classList.remove('hidden')});
+$('logout').addEventListener('click',()=>{$('app').classList.add('hidden');$('login').classList.remove('hidden')});
+document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===btn));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('hidden',s.id!==btn.dataset.section))}));
+$('predictionForm').addEventListener('submit',e=>{e.preventDefault();const v={age:+$('age').value,bp:+$('bp').value,chol:+$('chol').value,hr:+$('hr').value,smoking:+$('smoking').value,diabetes:+$('diabetes').value,activity:+$('activity').value,family:+$('family').value};let score=0;if(v.age>=55)score+=2;else if(v.age>=45)score+=1;if(v.bp>=140)score+=2;else if(v.bp>=130)score+=1;if(v.chol>=240)score+=2;else if(v.chol>=200)score+=1;if(v.smoking)score+=2;if(v.diabetes)score+=2;if(v.activity)score+=1;if(v.family)score+=1;
+let level=score<=2?'Lower illustrative factor count':score<=5?'Several factors to discuss':'Multiple factors to discuss';let cls=score<=2?'low':score<=5?'mod':'high';let advice=score<=2?'Keep up healthy habits and routine preventive checkups. This result cannot rule out heart disease.':score<=5?'Consider discussing these factors with a healthcare professional and checking blood pressure, cholesterol, and blood sugar.': 'Arrange a discussion with a healthcare professional about your risk factors and appropriate screening. If you have symptoms, seek medical care rather than relying on this demo.';
+lastAssessment={date:new Date().toLocaleString(),score,level,advice,cls};historyItems.unshift(lastAssessment);renderResult();renderFeedback();renderHistory();document.querySelector('[data-section="feedback"]').click()});
+function renderResult(){if(!lastAssessment)return;const r=$('predictionResult');r.className='result '+lastAssessment.cls;r.innerHTML='<strong>'+lastAssessment.level+'</strong>'+lastAssessment.advice+'<p class="small">Illustrative factor count: '+lastAssessment.score+'. This is not a validated risk score.</p>'}
+function renderFeedback(){if(!lastAssessment)return;$('feedbackIntro').textContent='Your latest demo assessment: '+lastAssessment.level+'. '+lastAssessment.advice;$('feedbackContent').innerHTML='<div class="tip"><div class="emoji">💜</div><h3>Next practical step</h3><p>'+(lastAssessment.score<=2?'Maintain healthy habits and follow routine screening advice.':'Book a non-emergency appointment to discuss your risk factors and the right tests for you.')+'</p></div><div class="tip"><div class="emoji">📋</div><h3>Use reliable medical advice</h3><p>Share your family history, readings, symptoms, and medicines with your healthcare professional. Do not change medication based on this demo.</p></div><div class="tip"><div class="emoji">🚨</div><h3>Do not ignore symptoms</h3><p>For chest pain/pressure, breathing difficulty, faintness, cold sweat, or pain spreading to the arm or jaw, seek emergency help immediately.</p></div>'}
+function renderHistory(){$('historyList').innerHTML=historyItems.length?historyItems.map(h=>'<div class="history-item"><b>'+h.level+'</b><div class="small">'+h.date+'</div><div class="small">Illustrative factor count: '+h.score+'</div></div>').join(''):'No assessments yet.'}
+$('checklist').addEventListener('change',()=>{const boxes=[...$('checklist').querySelectorAll('input')],n=boxes.filter(b=>b.checked).length;$('progressBar').style.width=(n/boxes.length*100)+'%';$('progressText').textContent=n+' of '+boxes.length+' habits completed'});
+$('clearHistory').addEventListener('click',()=>{historyItems=[];lastAssessment=null;renderHistory();$('settingsMessage').textContent='Session history cleared.';$('predictionResult').className='result';$('predictionResult').innerHTML='<strong>No assessment yet</strong>Complete the form to see illustrative feedback.';$('feedbackIntro').textContent='Generate a demo assessment to receive feedback here.'});
+</script>
+</body>
+</html>
